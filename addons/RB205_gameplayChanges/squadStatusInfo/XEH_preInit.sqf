@@ -15,10 +15,10 @@ Parameters:
 [
     "RB205_GC_SSI_Active",
     "CHECKBOX",
-    ["Enable Squad Size Info Markers","Aktiviere Markierungen auf der Karte, die die aktuelle Anzahl an Squad-Mitgliedern anzeigen."],
+    ["Enable Squad Size Info Markers","Enable markings on the map, that show the current count of squad members for each squad."],
     "[205] Miscellaneous",
-    true,
-    0,
+    false,
+    1,
     {},
     true
 ] call CBA_fnc_addSetting;

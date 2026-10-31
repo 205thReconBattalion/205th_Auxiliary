@@ -2,11 +2,16 @@ if(!isServer) exitWith {};
 
 _squadMarkerInfo = [
 	["RB205_squadInfo_marker_00", "(0-0) Pathfinder", "ColorBlack"],
+
 	["RB205_squadInfo_marker_10", "(1-0) Tamer", "ColorBlack"],
-	["RB205_squadInfo_marker_11", "(1-1) Zillo", "ColorGreen"],
-	["RB205_squadInfo_marker_12", "(1-2) Chimaera", "ColorRed"],
-	["RB205_squadInfo_marker_13", "(1-3) Rancor", "ColorBlue"],
-	["RB205_squadInfo_marker_14", "(1-4) Wampa", "ColorYellow"],
+	["RB205_squadInfo_marker_11", "(1-1) Zillo", "RB205_color11"],
+	["RB205_squadInfo_marker_12", "(1-2) Wampa", "RB205_color12"],
+	["RB205_squadInfo_marker_13", "(1-3) Rancor", "RB205_color13"],
+
+	["RB205_squadInfo_marker_20", "(2-0) Warden", "ColorBlack"],
+	["RB205_squadInfo_marker_21", "(2-1) Chimaera", "RB205_color21"],
+	["RB205_squadInfo_marker_22", "(2-2) Verminoth", "RB205_color22"],
+	
 	["RB205_squadInfo_marker_31", "(3-1) Banhsee", "ColorBlack"]
 ];
 _space = 300;
