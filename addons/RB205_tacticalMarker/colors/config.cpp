@@ -29,17 +29,22 @@ class CfgMarkerColors
 	};
 	class RB205_color12: ColorBlack 
 	{
-		name = "1-2 'Chimaera'";
-		color[] = {0.9,0,0,1};
+		name = "1-2 'Wampa'";
+		color[] = {0.85,0.85,0,1};
 	};
 	class RB205_color13: ColorBlack 
 	{
 		name = "1-3 'Rancor'";
 		color[] = {0,0,1,1};
 	};
-	class RB205_color14: ColorBlack 
+	class RB205_color21: ColorBlack 
 	{
-		name = "1-4 'Wampa'";
-		color[] = {0.85,0.85,0,1};
+		name = "2-1 'Chimaera'";
+		color[] = {0.9,0,0,1};
+	};
+	class RB205_color22: ColorBlack 
+	{
+		name = "2-2 'Verminoth'";
+		color[] = {1,0,1,1};
 	};
 };

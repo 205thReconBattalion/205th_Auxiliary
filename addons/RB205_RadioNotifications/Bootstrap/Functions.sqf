@@ -97,17 +97,28 @@ FODS_fnc_createRadioDialog = {
 				_colorCode = "#00CC00";
 			};
 			if (_callsign isEqualTo "1-2" || ["1-2-", _callsign] call BIS_fnc_inString) then {
-				_callsign = "[1-2] Chimaera";
-				_colorCode = "#FF0000";
+				_callsign = "[1-2] Wampa";
+				_colorCode = "#D9D900";
 			};
 			if (_callsign isEqualTo "1-3" || ["1-3-", _callsign] call BIS_fnc_inString) then {
 				_callsign = "[1-3] Rancor";
 				_colorCode = "#0000FF";
 			};
-			if (_callsign isEqualTo "1-4" || ["1-4-", _callsign] call BIS_fnc_inString) then {
-				_callsign = "[1-4] Wampa";
-				_colorCode = "#D9D900";
+			if (_callsign isEqualTo "2-0") then {
+				_callsign = "[2-0] Warden";
 			};
+			if (_callsign isEqualTo "2-1" || ["2-1-", _callsign] call BIS_fnc_inString) then {
+				_callsign = "[2-1] Chimaera";
+				_colorCode = "#FF0000";
+			};
+			if (_callsign isEqualTo "2-2" || ["2-2-", _callsign] call BIS_fnc_inString) then {
+				_callsign = "[2-2] Verminoth";
+				_colorCode = "#FF00FF";
+			};
+			/*if (["-E", _callsign] call BIS_fnc_inString) then {
+				_callsign += " (ARF)";
+			};*/
+
 			private _isPilot = [_unit, "pilot"] call ls_common_fnc_checkSkill;
 			if (["3-1", _callsign] call BIS_fnc_inString || _isPilot) then {
 				_callsign = "[3-1] Banshee";
