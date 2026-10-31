@@ -16,7 +16,7 @@
 [
 	"RB205_altSprint_enablePrimary", 
 	"CHECKBOX", 
-	["Enable for primary weapons","Weapon up animation will be disabled for primary weapons."], 
+	["Enable for primary weapons","Enable weapon up animation for primary weapons."], 
 	["[205] Miscellaneous", "Alternate Sprint Animation"],
 	false, 
 	0,
@@ -27,7 +27,7 @@
 [
 	"RB205_altSprint_enableSecondary", 
 	"CHECKBOX", 
-	["Enable for secondary weapons","Weapon up animation will be disabled for secondary weapons."], 
+	["Enable for secondary weapons","Enable weapon up animation for secondary weapons."], 
 	["[205] Miscellaneous", "Alternate Sprint Animation"],
 	false, 
 	0,
