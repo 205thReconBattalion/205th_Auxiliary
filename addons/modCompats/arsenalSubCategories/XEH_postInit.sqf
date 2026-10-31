@@ -34,14 +34,16 @@
         "JLTS_drugs_bacta","JLTS_drugs_kolto","JLTS_drugs_bacta_red","JLTS_drugs_protein","JLTS_drugs_medikit",
         "JLTS_drugs_stimulant_adrenal","JLTS_drugs_stimulant_battle","JLTS_drugs_stimulant_echaniBattle","JLTS_drugs_stimulant_hyperAdrenal","JLTS_drugs_stimulant_hyperBattle",
 
+        "ls_meme_goose",
+
         "442_BasicBandage","442_BactaBandage","442_BactaPack","442_Cauterizer","442_Vasko1000","442_Vasko500","442_Vasko250",
         "442_MyoplexarilStim","442_PerigenStim","442_PolybioticsStim",
         
-        "SFA_Anodyne_Stim","SFA_BactaIV_1000","SFA_BactaIV_250","SFA_BactaIV_500","SFA_Base_Stim","SFA_Battle_Stim","SFA_Kolto_Stim","SFA_Kyrprax_Stim","SFA_Parallactic_Stim","SFA_Polybiotic_Stim","SFA_AdvancedKoltoStim","SFA_AdvancedReflexStim","SFA_EnergizedKoltoStim",
+        "SFA_BactaIV_250","SFA_BactaIV_500","SFA_BactaIV_1000","SFA_Anodyne_Stim","SFA_Base_Stim","SFA_Battle_Stim","SFA_Kolto_Stim","SFA_Kyrprax_Stim","SFA_Parallactic_Stim","SFA_Polybiotic_Stim","SFA_AdvancedKoltoStim","SFA_AdvancedReflexStim","SFA_EnergizedKoltoStim",
+        "SFA_ConcussiveMissile_Gadget","SFA_ElectroDart_Gadget","SFA_EnergyShield_Gadget","SFA_WristRocket_Gadget",
 
         "OPTRE_Biofoam","OPTRE_MedKit","OPTRE_Medigel",
         "OPTRE_OQ_38_Wren_Drone_Item","OPTRE_OQ_38_Wren_Drone_Desert_Item","OPTRE_OQ_38_Wren_Drone_Jungle_Item","OPTRE_OQ_38_Wren_Drone_Snow_Item","OPTRE_OQ40_Minibee_Drone_Item","OPTRE_OQ40_Minibee_Drone_Black_Item","OPTRE_OQ40_Minibee_Drone_Tan_Item",
-        
 
         "Poly_Grapple","ConstructionMaterial","P_TacticalHead","Poly_AmmoDropItem","Poly_ShieldItem","Poly_ShieldMk2Item","Poly_BarrierItem","Poly_BarrierItem_Large","Poly_Medichield_Item","Poly_MedicalDropItem","Poly_SquadShield_Item","Poly_z6ShieldItem","P_A180_Module","P_SeekerDrone_Inventory",
 
