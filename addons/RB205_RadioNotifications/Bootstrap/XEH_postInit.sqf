@@ -25,3 +25,11 @@ if (!hasInterface) exitWith {};
 		call FODS_fnc_activateLayer;
 	}, [], 1] call CBA_fnc_waitAndExecute;
 }, false] call CBA_fnc_addPlayerEventHandler;
+
+//'Hide in third person': rows on screen go away the moment the player switches to an external view
+//switching back to first person brings nothing back, only new rows show up again
+["cameraView", {
+	if (FODS_RadioMessages_HideInThirdPerson && {call FODS_fnc_isThirdPerson}) then {
+		call FODS_fnc_clearRadioDialogs;
+	};
+}, false] call CBA_fnc_addPlayerEventHandler;

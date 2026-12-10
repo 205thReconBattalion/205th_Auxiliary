@@ -47,6 +47,17 @@ if (!FODS_RadioNotifications_hasTFAR) exitWith {};
 ] call CBA_fnc_addSetting;
 
 [
+	"FODS_RadioMessages_HideInThirdPerson",
+	"CHECKBOX",
+	["Hide in third person", "No new notifications while in third person, the ones on screen disappear when switching to it"],
+	["[205] Radio Notifications", "1 | General Settings"],
+	false,
+	0,
+	{},
+	false
+] call CBA_fnc_addSetting;
+
+[
 	"FODS_RadioMessages_Lifetime",
 	"SLIDER",
 	["Message lifetime", "How long a message stays visible, it has faded out completely at zero seconds"],

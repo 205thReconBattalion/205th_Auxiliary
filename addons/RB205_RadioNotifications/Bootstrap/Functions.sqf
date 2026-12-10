@@ -7,6 +7,29 @@ FODS_fnc_activateLayer = {
 	("FODS_RadioMessages" call BIS_fnc_rscLayer) cutRsc ["FODS_RadioMessages", "PLAIN", 0, true];
 };
 
+//true when the local player looks through an external camera (3rd person or the tactical/commander view)
+//zeus is left out on purpose, 'Show for Zeus' decides that on its own
+//no params on purpose: a bare `call` hands down the caller's _this, a params default would get swallowed by it
+FODS_fnc_isThirdPerson = {
+	if !(isNull (findDisplay 312)) exitWith {false};
+
+	cameraView in ["EXTERNAL", "GROUP"]
+};
+
+//wipes every row off the layer right away, fading ones included
+//the lifetime timers still running for those rows find nothing left and just exit
+FODS_fnc_clearRadioDialogs = {
+	if (!hasInterface) exitWith {};
+	FODS_RadioMessages_Active = [];
+
+	private _display = uiNamespace getVariable ["FODS_RadioMessages_Display", displayNull];
+	if (isNull _display) exitWith {};
+
+	{
+		ctrlDelete _x;
+	} forEach (allControls _display);
+};
+
 
 //draws one notification row on the title layer, safe to call unscheduled and safe to remoteExec
 //params: unit object or a plain name string, extra text, radio type (0 SR, 1 LR, 2 DD, 3 intercom)
@@ -16,6 +39,7 @@ FODS_fnc_createRadioDialog = {
 	if (!hasInterface) exitWith {};
 	if (isDedicated) exitWith {};
 	if !(isNull (findDisplay 49)) exitWith {}; // pause menu is open
+	if (FODS_RadioMessages_HideInThirdPerson && {call FODS_fnc_isThirdPerson}) exitWith {};
 
 	private _display = uiNamespace getVariable ["FODS_RadioMessages_Display", displayNull];
 	if (isNull _display) exitWith {};
@@ -86,7 +110,7 @@ FODS_fnc_createRadioDialog = {
 		if (FODS_RadioMessages_205NameConversion && _isLR) then {
 			//apply 205th LR callsign and color conversion
 
-			if (_callsign isEqualTo " ") then {
+			if (_callsign isEqualTo "0-0") then {
 				_callsign = "[HQ] Pathfinder";
 			};
 			if (_callsign isEqualTo "1-0") then {
