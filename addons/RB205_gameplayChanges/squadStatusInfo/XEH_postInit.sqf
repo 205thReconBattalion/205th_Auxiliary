@@ -50,11 +50,11 @@ while { RB205_GC_SSI_Active } do {
 	{
 		_squadName = ((_squadMarkerInfo select _i) select 1);
 		_squadCount = 0;
-		if(_i != 0) then {
+		//if(_i != 0) then {
 			_squadCount = {[_squadName select [1, 3], _x select [0, 3]] call BIS_fnc_inString} count _allPlayerGroups;
-		} else {
-			_squadCount = {" " == _x} count _allPlayerGroups;
-		};
+		//} else {
+			//_squadCount = {" " == _x} count _allPlayerGroups;
+		//};
 
 		// Hide empty groups (not completely)
 		if(_squadCount == 0) then {
