@@ -39,7 +39,7 @@
         "442_BasicBandage","442_BactaBandage","442_BactaPack","442_Cauterizer","442_Vasko1000","442_Vasko500","442_Vasko250",
         "442_MyoplexarilStim","442_PerigenStim","442_PolybioticsStim",
         
-        "SFA_BactaIV_250","SFA_BactaIV_500","SFA_BactaIV_1000","SFA_Anodyne_Stim","SFA_Base_Stim","SFA_Battle_Stim","SFA_Kolto_Stim","SFA_Kyrprax_Stim","SFA_Parallactic_Stim","SFA_Polybiotic_Stim","SFA_AdvancedKoltoStim","SFA_AdvancedReflexStim","SFA_EnergizedKoltoStim",
+        "SFA_AdvancedKoltoStim","SFA_AdvancedReflexStim","SFA_EnergizedKoltoStim",
         "SFA_ConcussiveMissile_Gadget","SFA_ElectroDart_Gadget","SFA_EnergyShield_Gadget","SFA_WristRocket_Gadget",
 
         "OPTRE_Biofoam","OPTRE_MedKit","OPTRE_Medigel",
