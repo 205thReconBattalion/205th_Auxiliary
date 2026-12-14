@@ -1,0 +1,455 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="Marker-Shortcut">
+    <Package name="MarkerShortcut">
+        <Key ID="STR_shadow_marker_mod">
+            <English>Marker-Shortcut</English>
+            <Czech>Marker-Shortcut</Czech>
+            <French>Marker-Shortcut</French>
+            <Spanish>Marker-Shortcut</Spanish>
+            <Italian>Marker-Shortcut</Italian>
+            <Polish>Marker-Shortcut</Polish>
+            <Portuguese>Marker-Shortcut</Portuguese>
+            <Russian>Marker-Shortcut</Russian>
+            <German>Marker-Shortcut</German>
+            <Korean>Marker-Shortcut</Korean>
+            <Japanese>Marker-Shortcut</Japanese>
+            <Chinese>Marker-Shortcut</Chinese>
+            <Chinesesimp>Marker-Shortcut</Chinesesimp>
+            <Turkish>Marker-Shortcut</Turkish>
+            <Hungarian>Marker-Shortcut</Hungarian>
+            <Ukrainian>Marker-Shortcut</Ukrainian>
+        </Key>
+        <Key ID="STR_shadow_marker_shortcut">
+            <English>Shortcut</English>
+            <Czech>Zkratka</Czech>
+            <French>Raccourci</French>
+            <Spanish>Atajo</Spanish>
+            <Italian>Scorciatoia</Italian>
+            <Polish>Skrót</Polish>
+            <Portuguese>Atalho</Portuguese>
+            <Russian>Сокращение</Russian>
+            <German>Kürzel</German>
+            <Korean>단축어</Korean>
+            <Japanese>ショートカット</Japanese>
+            <Chinese>捷徑</Chinese>
+            <Chinesesimp>快捷</Chinesesimp>
+            <Turkish>Kısayol</Turkish>
+            <Hungarian>Rövidítés</Hungarian>
+            <Ukrainian>Скорочення</Ukrainian>
+        </Key>
+        <Key ID="STR_shadow_marker_symbol">
+            <English>Symbol</English>
+            <Czech>Symbol</Czech>
+            <French>Symbole</French>
+            <Spanish>Símbolo</Spanish>
+            <Italian>Simbolo</Italian>
+            <Polish>Symbol</Polish>
+            <Portuguese>Símbolo</Portuguese>
+            <Russian>Символ</Russian>
+            <German>Symbol</German>
+            <Korean>기호</Korean>
+            <Japanese>シンボル</Japanese>
+            <Chinese>符號</Chinese>
+            <Chinesesimp>符号</Chinesesimp>
+            <Turkish>Sembol</Turkish>
+            <Hungarian>Szimbólum</Hungarian>
+            <Ukrainian>Символ</Ukrainian>
+        </Key>
+        <Key ID="STR_shadow_marker_color">
+            <English>Color</English>
+            <Czech>Barva</Czech>
+            <French>Couleur</French>
+            <Spanish>Color</Spanish>
+            <Italian>Colore</Italian>
+            <Polish>Kolor</Polish>
+            <Portuguese>Cor</Portuguese>
+            <Russian>Цвет</Russian>
+            <German>Farbe</German>
+            <Korean>색상</Korean>
+            <Japanese>色</Japanese>
+            <Chinese>顏色</Chinese>
+            <Chinesesimp>颜色</Chinesesimp>
+            <Turkish>Renk</Turkish>
+            <Hungarian>Szín</Hungarian>
+            <Ukrainian>Колір</Ukrainian>
+        </Key>
+        <Key ID="STR_shadow_marker_size">
+            <English>Size</English>
+            <Czech>Velikost</Czech>
+            <French>Taille</French>
+            <Spanish>Tamaño</Spanish>
+            <Italian>Dimensione</Italian>
+            <Polish>Rozmiar</Polish>
+            <Portuguese>Tamanho</Portuguese>
+            <Russian>Размер</Russian>
+            <German>Größe</German>
+            <Korean>크기</Korean>
+            <Japanese>サイズ</Japanese>
+            <Chinese>大小</Chinese>
+            <Chinesesimp>大小</Chinesesimp>
+            <Turkish>Boyut</Turkish>
+            <Hungarian>Méret</Hungarian>
+            <Ukrainian>Розмір</Ukrainian>
+        </Key>
+        <Key ID="STR_shadow_marker_channel">
+            <English>Channel</English>
+            <Czech>Kanál</Czech>
+            <French>Canal</French>
+            <Spanish>Canal</Spanish>
+            <Italian>Canale</Italian>
+            <Polish>Kanał</Polish>
+            <Portuguese>Canal</Portuguese>
+            <Russian>Канал</Russian>
+            <German>Kanal</German>
+            <Korean>채널</Korean>
+            <Japanese>チャンネル</Japanese>
+            <Chinese>頻道</Chinese>
+            <Chinesesimp>频道</Chinesesimp>
+            <Turkish>Kanal</Turkish>
+            <Hungarian>Csatorna</Hungarian>
+            <Ukrainian>Канал</Ukrainian>
+        </Key>
+        <Key ID="STR_shadow_marker_names">
+            <English>Names</English>
+            <Czech>Jména</Czech>
+            <French>Noms</French>
+            <Spanish>Nombres</Spanish>
+            <Italian>Nomi</Italian>
+            <Polish>Nazwy</Polish>
+            <Portuguese>Nomes</Portuguese>
+            <Russian>Имена</Russian>
+            <German>Namen</German>
+            <Korean>이름</Korean>
+            <Japanese>名前</Japanese>
+            <Chinese>名稱</Chinese>
+            <Chinesesimp>名称</Chinesesimp>
+            <Turkish>İsimler</Turkish>
+            <Hungarian>Nevek</Hungarian>
+            <Ukrainian>Назви</Ukrainian>
+        </Key>
+        <Key ID="STR_shadow_marker_new">
+            <English>New</English>
+            <Czech>Nový</Czech>
+            <French>Nouveau</French>
+            <Spanish>Nuevo</Spanish>
+            <Italian>Nuovo</Italian>
+            <Polish>Nowy</Polish>
+            <Portuguese>Novo</Portuguese>
+            <Russian>Новый</Russian>
+            <German>Neu</German>
+            <Korean>신규</Korean>
+            <Japanese>新規</Japanese>
+            <Chinese>新增</Chinese>
+            <Chinesesimp>新建</Chinesesimp>
+            <Turkish>Yeni</Turkish>
+            <Hungarian>Új</Hungarian>
+            <Ukrainian>Новий</Ukrainian>
+        </Key>
+        <Key ID="STR_shadow_marker_save">
+            <English>Save</English>
+            <Czech>Uložit</Czech>
+            <French>Enregistrer</French>
+            <Spanish>Guardar</Spanish>
+            <Italian>Salva</Italian>
+            <Polish>Zapisz</Polish>
+            <Portuguese>Guardar</Portuguese>
+            <Russian>Сохранить</Russian>
+            <German>Speichern</German>
+            <Korean>저장</Korean>
+            <Japanese>保存</Japanese>
+            <Chinese>儲存</Chinese>
+            <Chinesesimp>保存</Chinesesimp>
+            <Turkish>Kaydet</Turkish>
+            <Hungarian>Mentés</Hungarian>
+            <Ukrainian>Зберегти</Ukrainian>
+        </Key>
+        <Key ID="STR_shadow_marker_delete">
+            <English>Delete</English>
+            <Czech>Smazat</Czech>
+            <French>Supprimer</French>
+            <Spanish>Eliminar</Spanish>
+            <Italian>Elimina</Italian>
+            <Polish>Usuń</Polish>
+            <Portuguese>Eliminar</Portuguese>
+            <Russian>Удалить</Russian>
+            <German>Löschen</German>
+            <Korean>삭제</Korean>
+            <Japanese>削除</Japanese>
+            <Chinese>刪除</Chinese>
+            <Chinesesimp>删除</Chinesesimp>
+            <Turkish>Sil</Turkish>
+            <Hungarian>Törlés</Hungarian>
+            <Ukrainian>Видалити</Ukrainian>
+        </Key>
+        <Key ID="STR_shadow_marker_close">
+            <English>Close</English>
+            <Czech>Zavřít</Czech>
+            <French>Fermer</French>
+            <Spanish>Cerrar</Spanish>
+            <Italian>Chiudi</Italian>
+            <Polish>Zamknij</Polish>
+            <Portuguese>Fechar</Portuguese>
+            <Russian>Закрыть</Russian>
+            <German>Schließen</German>
+            <Korean>닫기</Korean>
+            <Japanese>閉じる</Japanese>
+            <Chinese>關閉</Chinese>
+            <Chinesesimp>关闭</Chinesesimp>
+            <Turkish>Kapat</Turkish>
+            <Hungarian>Bezárás</Hungarian>
+            <Ukrainian>Закрити</Ukrainian>
+        </Key>
+        <Key ID="STR_shadow_marker_on">
+            <English>On</English>
+            <Czech>Zap</Czech>
+            <French>Marche</French>
+            <Spanish>Activo</Spanish>
+            <Italian>Attivo</Italian>
+            <Polish>Wł.</Polish>
+            <Portuguese>Ligado</Portuguese>
+            <Russian>Вкл</Russian>
+            <German>An</German>
+            <Korean>켜짐</Korean>
+            <Japanese>オン</Japanese>
+            <Chinese>開</Chinese>
+            <Chinesesimp>开</Chinesesimp>
+            <Turkish>Açık</Turkish>
+            <Hungarian>Be</Hungarian>
+            <Ukrainian>Увімк</Ukrainian>
+        </Key>
+        <Key ID="STR_shadow_marker_off">
+            <English>Off</English>
+            <Czech>Vyp</Czech>
+            <French>Arrêt</French>
+            <Spanish>Inactivo</Spanish>
+            <Italian>Spento</Italian>
+            <Polish>Wył.</Polish>
+            <Portuguese>Desligado</Portuguese>
+            <Russian>Выкл</Russian>
+            <German>Aus</German>
+            <Korean>꺼짐</Korean>
+            <Japanese>オフ</Japanese>
+            <Chinese>關</Chinese>
+            <Chinesesimp>关</Chinesesimp>
+            <Turkish>Kapalı</Turkish>
+            <Hungarian>Ki</Hungarian>
+            <Ukrainian>Вимк</Ukrainian>
+        </Key>
+        <Key ID="STR_shadow_marker_editList">
+            <English>Edit List</English>
+            <Czech>Upravit seznam</Czech>
+            <French>Modifier la liste</French>
+            <Spanish>Editar lista</Spanish>
+            <Italian>Modifica elenco</Italian>
+            <Polish>Edytuj listę</Polish>
+            <Portuguese>Editar lista</Portuguese>
+            <Russian>Изменить список</Russian>
+            <German>Liste bearbeiten</German>
+            <Korean>목록 편집</Korean>
+            <Japanese>リストを編集</Japanese>
+            <Chinese>編輯清單</Chinese>
+            <Chinesesimp>编辑列表</Chinesesimp>
+            <Turkish>Listeyi düzenle</Turkish>
+            <Hungarian>Lista szerkesztése</Hungarian>
+            <Ukrainian>Редагувати список</Ukrainian>
+        </Key>
+        <Key ID="STR_shadow_marker_none">
+            <English>None</English>
+            <Czech>Žádné</Czech>
+            <French>Aucun</French>
+            <Spanish>Ninguno</Spanish>
+            <Italian>Nessuno</Italian>
+            <Polish>Brak</Polish>
+            <Portuguese>Nenhum</Portuguese>
+            <Russian>Нет</Russian>
+            <German>Keine</German>
+            <Korean>없음</Korean>
+            <Japanese>なし</Japanese>
+            <Chinese>無</Chinese>
+            <Chinesesimp>无</Chinesesimp>
+            <Turkish>Yok</Turkish>
+            <Hungarian>Nincs</Hungarian>
+            <Ukrainian>Немає</Ukrainian>
+        </Key>
+        <Key ID="STR_shadow_marker_nameHint">
+            <English>Enter a name, then New</English>
+            <Czech>Zadejte jméno a pak Nový</Czech>
+            <French>Entrez un nom, puis Nouveau</French>
+            <Spanish>Escriba un nombre y pulse Nuevo</Spanish>
+            <Italian>Inserisci un nome, poi Nuovo</Italian>
+            <Polish>Wpisz nazwę, potem Nowy</Polish>
+            <Portuguese>Introduza um nome e depois Novo</Portuguese>
+            <Russian>Введите имя, затем Новый</Russian>
+            <German>Name eingeben, dann Neu</German>
+            <Korean>이름을 입력한 뒤 신규</Korean>
+            <Japanese>名前を入力してから新規</Japanese>
+            <Chinese>輸入名稱，然後按新增</Chinese>
+            <Chinesesimp>输入名称，然后点新建</Chinesesimp>
+            <Turkish>Bir ad girin, sonra Yeni</Turkish>
+            <Hungarian>Írjon be egy nevet, majd Új</Hungarian>
+            <Ukrainian>Введіть назву, потім Новий</Ukrainian>
+        </Key>
+        <Key ID="STR_shadow_marker_defaults">
+            <English>Defaults</English>
+            <Czech>Výchozí</Czech>
+            <French>Défauts</French>
+            <Spanish>Predeterminados</Spanish>
+            <Italian>Predefiniti</Italian>
+            <Polish>Domyślne</Polish>
+            <Portuguese>Padrões</Portuguese>
+            <Russian>Стандарт</Russian>
+            <German>Vorgaben</German>
+            <Korean>기본값</Korean>
+            <Japanese>デフォルト</Japanese>
+            <Chinese>預設</Chinese>
+            <Chinesesimp>默认</Chinesesimp>
+            <Turkish>Varsayılan</Turkish>
+            <Hungarian>Alapértelmezés</Hungarian>
+            <Ukrainian>Стандарт</Ukrainian>
+        </Key>
+        <Key ID="STR_shadow_marker_unique">
+            <English>Unique</English>
+            <Czech>Jedinečné</Czech>
+            <French>Unique</French>
+            <Spanish>Único</Spanish>
+            <Italian>Univoco</Italian>
+            <Polish>Unikalne</Polish>
+            <Portuguese>Único</Portuguese>
+            <Russian>Уникальные</Russian>
+            <German>Einmalig</German>
+            <Korean>고유</Korean>
+            <Japanese>重複なし</Japanese>
+            <Chinese>不重複</Chinese>
+            <Chinesesimp>不重复</Chinesesimp>
+            <Turkish>Benzersiz</Turkish>
+            <Hungarian>Egyedi</Hungarian>
+            <Ukrainian>Унікальні</Ukrainian>
+        </Key>
+        <Key ID="STR_shadow_marker_uniqueHint">
+            <English>Hide names already used by any marker on the map</English>
+            <Czech>Skrýt jména, která už má jakákoli značka na mapě</Czech>
+            <French>Masque les noms déjà utilisés par n'importe quel marqueur sur la carte</French>
+            <Spanish>Oculta los nombres ya usados por cualquier marcador del mapa</Spanish>
+            <Italian>Nasconde i nomi già usati da un qualsiasi marcatore sulla mappa</Italian>
+            <Polish>Ukrywa nazwy już użyte przez dowolny znacznik na mapie</Polish>
+            <Portuguese>Oculta nomes já usados por qualquer marcador no mapa</Portuguese>
+            <Russian>Скрывает имена, уже занятые любым маркером на карте</Russian>
+            <German>Blendet Namen aus, die schon irgendein Marker auf der Karte trägt</German>
+            <Korean>지도의 어떤 마커에든 이미 쓰인 이름을 숨깁니다</Korean>
+            <Japanese>地図上のどのマーカーでも使用済みの名前を隠します</Japanese>
+            <Chinese>隱藏已被地圖上任何標記使用的名稱</Chinese>
+            <Chinesesimp>隐藏已被地图上任何标记使用的名称</Chinesesimp>
+            <Turkish>Haritadaki herhangi bir işaretçide kullanılmış adları gizler</Turkish>
+            <Hungarian>Elrejti a neveket, ha azokat már bármelyik jelölő használja a térképen</Hungarian>
+            <Ukrainian>Ховає назви, які вже має будь-який маркер на карті</Ukrainian>
+        </Key>
+        <Key ID="STR_shadow_marker_optEnabled">
+            <English>Marker-Shortcut</English>
+            <Czech>Marker-Shortcut</Czech>
+            <French>Marker-Shortcut</French>
+            <Spanish>Marker-Shortcut</Spanish>
+            <Italian>Marker-Shortcut</Italian>
+            <Polish>Marker-Shortcut</Polish>
+            <Portuguese>Marker-Shortcut</Portuguese>
+            <Russian>Marker-Shortcut</Russian>
+            <German>Marker-Shortcut</German>
+            <Korean>Marker-Shortcut</Korean>
+            <Japanese>Marker-Shortcut</Japanese>
+            <Chinese>Marker-Shortcut</Chinese>
+            <Chinesesimp>Marker-Shortcut</Chinesesimp>
+            <Turkish>Marker-Shortcut</Turkish>
+            <Hungarian>Marker-Shortcut</Hungarian>
+            <Ukrainian>Marker-Shortcut</Ukrainian>
+        </Key>
+        <Key ID="STR_shadow_marker_optEnabledHint">
+            <English>Map button and automatic symbol, color, size and channel.</English>
+            <Czech>Tlačítko na mapě a automatický symbol, barva, velikost a kanál.</Czech>
+            <French>Bouton sur la carte et symbole, couleur, taille et canal automatiques.</French>
+            <Spanish>Botón del mapa y símbolo, color, tamaño y canal automáticos.</Spanish>
+            <Italian>Pulsante sulla mappa e simbolo, colore, dimensione e canale automatici.</Italian>
+            <Polish>Przycisk na mapie oraz automatyczny symbol, kolor, rozmiar i kanał.</Polish>
+            <Portuguese>Botão no mapa e símbolo, cor, tamanho e canal automáticos.</Portuguese>
+            <Russian>Кнопка на карте и автоматические символ, цвет, размер и канал.</Russian>
+            <German>Kartenknopf und automatisches Symbol, Farbe, Größe und Kanal.</German>
+            <Korean>지도 버튼과 자동 기호, 색, 크기, 채널.</Korean>
+            <Japanese>地図ボタンと、シンボル・色・サイズ・チャンネルの自動設定。</Japanese>
+            <Chinese>地圖按鈕，以及符號、顏色、大小和頻道的自動設定。</Chinese>
+            <Chinesesimp>地图按钮，以及符号、颜色、大小和频道的自动设置。</Chinesesimp>
+            <Turkish>Harita düğmesi ve otomatik simge, renk, boyut ve kanal.</Turkish>
+            <Hungarian>Térkép gomb, valamint automatikus szimbólum, szín, méret és csatorna.</Hungarian>
+            <Ukrainian>Кнопка на карті та автоматичні символ, колір, розмір і канал.</Ukrainian>
+        </Key>
+        <Key ID="STR_shadow_marker_optNames">
+            <English>Name suggestions</English>
+            <Czech>Návrhy jmen</Czech>
+            <French>Suggestions de noms</French>
+            <Spanish>Sugerencias de nombres</Spanish>
+            <Italian>Suggerimenti nomi</Italian>
+            <Polish>Podpowiedzi nazw</Polish>
+            <Portuguese>Sugestões de nomes</Portuguese>
+            <Russian>Подсказки имён</Russian>
+            <German>Namensvorschläge</German>
+            <Korean>이름 제안</Korean>
+            <Japanese>名前の候補</Japanese>
+            <Chinese>名稱建議</Chinese>
+            <Chinesesimp>名称建议</Chinesesimp>
+            <Turkish>İsim önerileri</Turkish>
+            <Hungarian>Névjavaslatok</Hungarian>
+            <Ukrainian>Пропозиції назв</Ukrainian>
+        </Key>
+        <Key ID="STR_shadow_marker_optNamesHint">
+            <English>Name list next to Insert Marker.</English>
+            <Czech>Seznam jmen vedle vložení značky.</Czech>
+            <French>Liste de noms à côté d'Insérer un marqueur.</French>
+            <Spanish>Lista de nombres junto a Insertar marcador.</Spanish>
+            <Italian>Elenco nomi accanto a Inserisci marcatore.</Italian>
+            <Polish>Lista nazw obok Wstaw znacznik.</Polish>
+            <Portuguese>Lista de nomes ao lado de Inserir marcador.</Portuguese>
+            <Russian>Список имён рядом с Вставить маркер.</Russian>
+            <German>Namensliste neben Marker einfügen.</German>
+            <Korean>마커 삽입 옆의 이름 목록.</Korean>
+            <Japanese>マーカー挿入の横に出る名前リスト。</Japanese>
+            <Chinese>插入標記旁邊的名稱清單。</Chinese>
+            <Chinesesimp>插入标记旁边的名称列表。</Chinesesimp>
+            <Turkish>İşaretçi ekle yanındaki isim listesi.</Turkish>
+            <Hungarian>Névlista a jelölő beszúrása mellett.</Hungarian>
+            <Ukrainian>Список назв поруч із Вставити маркер.</Ukrainian>
+        </Key>
+        <Key ID="STR_shadow_marker_search">
+            <English>Search</English>
+            <Czech>Hledat</Czech>
+            <French>Rechercher</French>
+            <Spanish>Buscar</Spanish>
+            <Italian>Cerca</Italian>
+            <Polish>Szukaj</Polish>
+            <Portuguese>Procurar</Portuguese>
+            <Russian>Поиск</Russian>
+            <German>Suche</German>
+            <Korean>검색</Korean>
+            <Japanese>検索</Japanese>
+            <Chinese>搜尋</Chinese>
+            <Chinesesimp>搜索</Chinesesimp>
+            <Turkish>Ara</Turkish>
+            <Hungarian>Keresés</Hungarian>
+            <Ukrainian>Пошук</Ukrainian>
+        </Key>
+        <Key ID="STR_shadow_marker_searchHint">
+            <English>Search markers. A click moves the map there.</English>
+            <Czech>Hledat značky. Kliknutí posune mapu.</Czech>
+            <French>Chercher des marqueurs. Un clic déplace la carte.</French>
+            <Spanish>Buscar marcadores. Un clic mueve el mapa.</Spanish>
+            <Italian>Cerca marcatori. Un clic sposta la mappa.</Italian>
+            <Polish>Szukaj znaczników. Kliknięcie przesuwa mapę.</Polish>
+            <Portuguese>Procurar marcadores. Um clique move o mapa.</Portuguese>
+            <Russian>Поиск маркеров. Щелчок сдвигает карту.</Russian>
+            <German>Marker suchen. Ein Klick verschiebt die Karte dorthin.</German>
+            <Korean>마커 검색. 클릭하면 지도가 그곳으로 이동합니다.</Korean>
+            <Japanese>マーカーを検索。クリックで地図をそこへ移します。</Japanese>
+            <Chinese>搜尋標記。點一下就把地圖移到那裡。</Chinese>
+            <Chinesesimp>搜索标记。点一下就把地图移到那里。</Chinesesimp>
+            <Turkish>İşaretçi ara. Tıklama haritayı oraya kaydırır.</Turkish>
+            <Hungarian>Jelölők keresése. A kattintás oda viszi a térképet.</Hungarian>
+            <Ukrainian>Пошук маркерів. Клік пересуває карту туди.</Ukrainian>
+        </Key>
+    </Package>
+</Project>
